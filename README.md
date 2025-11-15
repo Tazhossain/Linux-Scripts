@@ -183,15 +183,6 @@ Should work on most Debian/Ubuntu/Fedora/Arch-based distros.
 
 ---
 
-## 📝 Notes
-
-- All scripts require `sudo` for system modifications
-- Scripts auto-detect package managers (apt/dnf/pacman)
-- No comments in code = clean & minimal
-- Real implementations, no demos or placeholders
-
----
-
 ## 🔗 Links
 
 - **GitHub:** [@tazhossain](https://github.com/tazhossain)
